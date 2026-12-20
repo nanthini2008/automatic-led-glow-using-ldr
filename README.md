@@ -13,7 +13,8 @@ Components Required
 - LED
 - Connecting Wires
 
-Circuit Connections
+Circuit Connections<img width="1600" height="851" alt="off" src="https://github.com/user-attachments/assets/5c6257cc-79e1-4c0d-bcb0-8c3c591277cb" />
+
 
 - LDR one terminal – 5V
 - LDR other terminal – A0
@@ -33,3 +34,13 @@ Applications
 - Automatic street lights
 - Smart lighting systems
 - Energy-saving lighting
+## Project Images
+
+### Circuit Connection
+![Circuit](circuit.jpeg)
+
+### Light OFF Condition
+![Light OFF](off.jpeg)
+
+### Light ON Condition
+![Light ON](on.jpeg)
